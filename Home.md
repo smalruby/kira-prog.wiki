@@ -4,8 +4,8 @@
 
 このウェブサイトでは、書籍「小学生から楽しむ きらきらRubyプログラミング」の情報を書いているよ。
 
- - [日経BPブックナビ](https://www.nikkeibp.co.jp/atclpubmkt/book/14/B26200/)
- - [Amazon](https://www.amazon.co.jp/dp/4822286398/ref=cm_sw_em_r_mt_dp_U_JLIUEbYS37TF6)
+ - [Amazonで購入する](https://www.amazon.co.jp/dp/4822286398/ref=cm_sw_em_r_mt_dp_U_JLIUEbYS37TF6)
+ - [楽天ブックスで購入する](https://books.rakuten.co.jp/rb/16322035/)
 
 ### Macを使っている人へ
 
