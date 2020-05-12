@@ -1,8 +1,11 @@
-# 書籍「きらきらRubyプログラミング」
+# 書籍「小学生から楽しむ きらきらRubyプログラミング」
 
 ### ようこそ
 
-このウェブサイトでは、書籍「きらきらRubyプログラミング」の情報を書いているよ。
+このウェブサイトでは、書籍「小学生から楽しむ きらきらRubyプログラミング」の情報を書いているよ。
+
+ - [日経BPブックナビ](https://www.nikkeibp.co.jp/atclpubmkt/book/14/B26200/)
+ - [Amazon](https://www.amazon.co.jp/dp/4822286398/ref=cm_sw_em_r_mt_dp_U_JLIUEbYS37TF6)
 
 ### Macを使っている人へ
 
