@@ -9,7 +9,7 @@
 もしまちがいを見つけたときはお手数ですが kira-prog@smalruby.jp までメールで連絡してください。
 
 ```
-宛先: kira-prog@smalruby.jp
+メールアドレス: kira-prog@smalruby.jp
 件名: きらプロのまちがいをみつけました
 
 (本文の例)
