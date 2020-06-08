@@ -1,3 +1,8 @@
+## 書籍情報
+
+ - [Macを使っている人へ(PDF形式)](files/for_mac.pdf)
+ - [正誤表](errata)」
+
 ## ソフトウェア
 
  - [スモウルビー](https://smalruby.jp/smalruby3-gui/)
