@@ -1,6 +1,6 @@
 ## 書籍情報
 
- - [Macを使っている人へ(PDF形式)](files/for_mac.pdf)
+ - [Macを使っている人へ](files/for_mac.pdf)
  - [正誤表](errata)」
 
 ## ソフトウェア
